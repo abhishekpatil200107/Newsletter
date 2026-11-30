@@ -1,0 +1,26 @@
+Test_ID,Check,Target_Environment,Actual_Result,Evidence_File,Notes
+QA01,Max content width 600px,Browser,PASS — 600px maximum at 1200px viewport; narrower viewports fit within available page width.,EVIDENCE/chromium_1200px.png,Chromium 156.0.8078.73; CSS max-width 600px.
+QA02,Header wordmark and hero copy,Browser,PASS — wordmark image and exact hero heading/body rendered.,EVIDENCE/chromium_600px.png,Five images loaded.
+QA03,All three resource sections,Browser,PASS — three resource cards and supplied copy rendered.,EVIDENCE/chromium_600px.png,All card images loaded.
+QA04,Closing CTA and footer,Browser,"PASS — closing copy, both CTA links and footer links/details rendered.",EVIDENCE/chromium_600px.png,Targets verified as local files.
+QA05,All approved copy exact,Review,PASS — compared visible copy with CONTENT_AND_DESIGN_SPEC.txt.,newsletter.html,Text content and punctuation retained; decorative numbering added per visual reference.
+QA06,No external CSS,Review,PASS — no stylesheet links or external CSS imports.,newsletter.html,Base declarations are inline.
+QA07,No JavaScript,Review,PASS — no script elements or JavaScript.,newsletter.html,Static email markup.
+QA08,Base styling inline,Review,PASS — base presentation styles appear in inline style attributes.,newsletter.html,Head style block contains responsive rules only.
+QA09,Only media queries at 600px and 480px,Review,"PASS — exactly two embedded media queries, at 600px and 480px.",newsletter.html,Verified in Chromium parsed stylesheet.
+QA10,No Flexbox or CSS Grid,Review,PASS — no flex/grid declarations.,newsletter.html,Table layout.
+QA11,Descriptive alt for content images,Review,PASS — five content images have supplied descriptive alt text.,newsletter.html,No decorative image used.
+QA12,All image paths resolve locally,Browser,PASS — all 5/5 image files loaded.,EVIDENCE/chromium_600px.png,Relative paths under optimized_images/.
+QA13,CTA local destination loads,Browser,PASS — all 11 link instances resolve in the included LANDING_PAGE folder per LINK_REGISTER.csv.,EMAIL_QA_MATRIX.csv,Both canonical LANDING_PAGE/ and LANDING PAGE/ directories are included.
+QA14,HTML under 100KB,Review,"PASS — 9,676 bytes.",newsletter.html,Image assets excluded.
+QA15,No overflow at 375px,Browser,PASS — document width 375px equals viewport; email width 351px.,EVIDENCE/chromium_375px.png,Chromium 156.0.8078.73.
+QA16,No overflow at 480px,Browser,PASS — document width 480px equals viewport; email width 456px.,EVIDENCE/chromium_480px.png,Chromium 156.0.8078.73.
+QA17,No overflow at 600px,Browser,PASS — document width 600px equals viewport; email width 576px.,EVIDENCE/chromium_600px.png,12px outer gutter on both sides.
+QA18,Desktop layout at 1200px,Browser,PASS — centered email width 600px; document width 1200px.,EVIDENCE/chromium_1200px.png,Chromium 156.0.8078.73.
+QA19,Meaningful keyboard focus behavior,Browser,PASS — Tab moves focus to first linked resource image; browser focus outline is auto.,EMAIL_QA_MATRIX.csv,Chromium 156.0.8078.73.
+QA20,Contrast and text readability,Review,PASS — primary text combinations meet WCAG AA contrast; small muted copy checked.,Technical_Compatibility_Report.md,See contrast ratios in report.
+QA21,Gmail client observed if accessible,Email client,NOT_TESTED — no Gmail client available in this environment.,,Do not infer browser rendering as Gmail compatibility.
+QA22,Outlook client observed if accessible,Email client,NOT_TESTED — no Outlook client available in this environment.,,Do not infer browser rendering as Outlook compatibility.
+QA23,Apple Mail client observed if accessible,Email client,NOT_TESTED — no Apple Mail client available in this environment.,,Do not infer browser rendering as Apple Mail compatibility.
+QA24,Evidence dates and versions recorded,Review,PASS — dated 30 November 2026; Chromium version recorded.,Technical_Compatibility_Report.md,Browser screenshots included.
+QA25,Untested environments marked NOT_TESTED,Review,PASS — unavailable email clients and untested browsers explicitly marked NOT_TESTED.,CLIENT_COMPATIBILITY_MATRIX.csv,

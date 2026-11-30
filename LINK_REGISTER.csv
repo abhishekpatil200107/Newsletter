@@ -1,0 +1,9 @@
+Link_ID,Display_Text,Local_Destination,Usage
+L01,EXPLORE THE RESOURCES,LANDING_PAGE/resources.html,Primary CTA
+L02,FIND YOUR STRATEGIC FOCUS,LANDING_PAGE/strategy.html,Resource 1
+L03,MAKE OPERATIONS WORK HARDER,LANDING_PAGE/operations.html,Resource 2
+L04,PREPARE FOR SUSTAINABLE GROWTH,LANDING_PAGE/growth.html,Resource 3
+L05,VIEW THE ADVISORY GUIDE,LANDING_PAGE/resources.html,Closing CTA
+L06,Contact,LANDING_PAGE/contact.html,Footer
+L07,Resources,LANDING_PAGE/resources.html,Footer
+L08,Privacy,LANDING_PAGE/privacy.html,Footer

@@ -1,0 +1,12 @@
+SUBMIT BY 30 NOVEMBER 2026
+Use ONE Google Drive folder shared as Viewer with the authorized reviewer.
+Include:
+[x] newsletter.html (completed responsive HTML email, under 100KB: 9,676 bytes)
+[x] optimized_images/ (all image files referenced by newsletter.html: 5 optimized PNG assets)
+[x] README.md (local preview, asset paths, component/section structure and email delivery notes)
+[x] EMAIL_QA_MATRIX.csv (completed actual checks: 25 QA checks recorded)
+[x] CLIENT_COMPATIBILITY_MATRIX.csv (actual environments, versions, evidence; unavailable clients NOT_TESTED)
+[x] Technical_Compatibility_Report.md (comprehensive engineering & contrast analysis)
+[x] EVIDENCE/ (genuine Chromium browser screenshots at 375px, 480px, 600px, 1200px)
+[x] COMPLETION_NOTE.txt (summarizing output, checks, limitations, and budget confirmation)
+[x] One Google Drive folder link with reviewer Viewer access

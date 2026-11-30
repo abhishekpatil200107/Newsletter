@@ -1,0 +1,9 @@
+Environment,Version,Viewport,Result_PASS_FAIL_NOT_TESTED,Evidence,Issue_or_Notes
+Chrome browser,156.0.8078.73,"375px, 480px, 600px, 1200px",PASS,EVIDENCE/chromium_*.png,Headless Chromium in sandbox; no horizontal overflow; all images loaded.
+Firefox browser,,,NOT_TESTED,,Not installed/available in this session.
+Edge browser,,,NOT_TESTED,,Not installed/available in this session.
+Gmail web,,,NOT_TESTED,,No authenticated Gmail/email client available.
+Gmail mobile,,,NOT_TESTED,,No mobile Gmail app/device available.
+Outlook desktop,,,NOT_TESTED,,No Outlook desktop client available.
+Outlook web,,,NOT_TESTED,,No authenticated Outlook web client available.
+Apple Mail,,,NOT_TESTED,,No Apple Mail/macOS client available.
